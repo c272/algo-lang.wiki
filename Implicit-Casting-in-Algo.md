@@ -1,5 +1,6 @@
-When casting, you can only go one way, "up the heirarchy".
-Here's the route that a value will take when you're casting.
+Algo is strongly typed, but uses implicit casts to make sensible operations work properly (for example, `float + int` will create a `float`, and won't throw an error). When casting, you can only go up the casting hierarchy without using explicit casts.
+
+Here's the route that a value will take when you're casting, starting from an integer.
 
 ```
 integer -> rational -> float -> string
