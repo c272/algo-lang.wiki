@@ -17,8 +17,8 @@ You use a double equals ("==") to check whether something is equal to something 
 | x != y  | Is 'x' not equal to 'y'?  |
 | x < y | Is 'x' less than 'y'? |
 | x <= y | Is 'x' less than or equal to 'y'? |
-| x > y | Is 'x' more than 'y'? |
-| x >= y | Is 'x' more than or equal to 'y'? |
+| x > y | Is 'x' greater than 'y'? |
+| x >= y | Is 'x' greater than or equal to 'y'? |
 | x & y | Is 'x' true and 'y' true? |
 | x \| y | Is 'x' true or 'y' true? |
 | !x | Is the invert of 'x' true? |
