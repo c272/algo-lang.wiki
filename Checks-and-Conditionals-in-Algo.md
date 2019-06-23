@@ -21,6 +21,4 @@ You use a double equals ("==") to check whether something is equal to something 
 | x >= y | Is 'x' more than or equal to 'y'? |
 | x & y | Is 'x' true and 'y' true? |
 | x \| y | Is 'x' true or 'y' true? |
-
-
  
