@@ -38,4 +38,18 @@ for (i in [0, 1, 2, 3]) {
     print x[i];
 }
 ```
+The given index name in a for loop begins at zero, and ends at the index corresponding to the last element of the array. For literal ranges, the index loops inclusive of the given end number.
 
+### "While" Loops
+While loops are used to complete an action until a condition is broken. For example, looping a specific number of times, or until the user clicks "Quit". A while block contains a check within brackets. When broken, the code inside the while block will not run again. If that condition is still true, the while block will run until it is not.
+
+```
+let x = 0;
+while (x != null & x <= 5) {
+    print x;
+    x++;
+}
+
+print x; //x == 6
+```
+For more information on checks, refer to this article on [checks and conditionals]().
