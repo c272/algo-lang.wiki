@@ -16,3 +16,26 @@ else {
 ```
 
 Inside the brackets of the if/else if blocks are checks, which (if passed) will cause the statements inside the block to execute. For more information on that, see the [checks and conditionals article]().
+
+### "For" Loops
+For loops are typically used to enumerate over arrays, or repeat a statement a number of times. If you have an existing array, you can use a for loop to enumerate over it. For loops will also take literal arrays. Here is an example of all of those types.
+
+```
+//Enumerating an existing list.
+let array = [0, 1, 2, 3, 4];
+for (i in array) {
+    print array[i];
+}
+
+//Enumerating for a range. (This starts at "0", and is inclusive of the end number)
+for (i up to 5) {
+    print i; //0, 1, 2, 3, 4, 5
+}
+
+//Enumerating a literal array.
+for (i in [0, 1, 2, 3]) {
+    let x = [4, 5, 6, 7];
+    print x[i];
+}
+```
+
