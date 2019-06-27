@@ -22,6 +22,7 @@ String,
         Null
 
 Variables can be of the following types:
+
 | Type  | Example Value |
 | ------------- | ------------- |
 | String  | "example"  |
