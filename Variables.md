@@ -10,16 +10,6 @@ To delete a variable, you use the "disregard" keyword. You can disregard a singl
 disregard b;
 disregard *;
 ```
-String,
-        Integer,
-        Float,
-        Rational,
-        Boolean,
-        List,
-        Function,
-        EmulatedFunction,
-        Object,
-        Null
 
 Variables can be of the following types:
 
