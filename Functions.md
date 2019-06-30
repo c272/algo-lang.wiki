@@ -12,4 +12,35 @@ let f(x, y) = {
 }
 ```
 
-What if you want to return a value from a function? Well, you use the `return` keyword inside a function.
+What if you want to return a value from a function? Well, you use the `return` keyword inside a function. This can return nothing, and simply exit the function (`return;` with no value) or return a given value (`return [expr];`). Here are some examples of returning values for illustration purposes:
+
+#### Returning an expression.
+```
+//define a function that returns something
+let f(x) = {
+    return x + 2;
+}
+
+//get a number to put into the function
+let number = 3;
+
+//call the function and get something back
+let numberPlusTwo = f(number);
+print "The number 3 plus two is " + numberPlusTwo + ".";
+```
+
+#### Returning for flow.
+```
+//define a function that prints things
+let f(x) = {
+    if (x != "hello world") 
+    { 
+        return; 
+    }
+
+    print "Hello to you too!";
+}
+
+f("bar"); //this doesn't print anything
+f("hello world") //this prints "Hello to you too!"
+```
