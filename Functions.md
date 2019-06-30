@@ -11,3 +11,5 @@ let f(x, y) = {
     ...
 }
 ```
+
+What if you want to return a value from a function? Well, you use the `return` keyword inside a function.
