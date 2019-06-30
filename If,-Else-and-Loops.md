@@ -53,3 +53,18 @@ while (x != null & x <= 5) {
 print x; //x == 6
 ```
 For more information on checks, refer to this article on [checks and conditionals]().
+
+### Breaking
+To stop a loop while it's running, you use a return statement to return a value, or a break statement to simply stop the loop. Here is an example of both below:
+```
+//Break with return statement.
+for (i up to 3) {
+    print i;
+    return; //only prints "0"
+}
+
+//Break with break statement.
+for (i up to 3) {
+    break;
+}
+```
