@@ -46,4 +46,20 @@ f("bar"); //this doesn't print anything
 f("hello world") //this prints "Hello to you too!"
 ```
 ## Function Delegates
-To pass a function as a 
+To pass a function as a delegate, for use as a callback function or other, you can simply pass functions like any other variable. Here's an example of calling a callback function that's passed in with some parameters.
+```
+//an example callback function which prints things
+let callback(somevar) = {
+    print "the provided number plus 2 is " + somevar;
+}
+
+let f(x, cb) = {
+    x += 2;
+
+    //call the callback with x as a parameter
+    cb(x);
+}
+
+//pass in the callback function as a parameter here
+f(4, callback); //prints "the provided number plus 2 is 6"
+```
