@@ -35,6 +35,6 @@ library myLib
 
 Libraries can access **any value in the same scope or lower** in the scope heirarchy. For example, here is a list of nested libraries:
 ```
-global -> lib1 -> lib2 -> lib3
+(highest) global -> lib1 -> lib2 -> lib3 (lowest)
 ```
 Global scope can access any values within all three libraries. However, `lib2` can only access itself and `lib3`. Following the same principle, `lib1` can only access itself, `lib2` and `lib3`.
