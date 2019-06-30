@@ -18,4 +18,4 @@ let myEnum = object {
     let value2 = 1;
 };
 ```
-**This does also mean that enums are mutable, and can be changed at runtime.** This is highly recommended against.
+**This does also mean that enums are mutable, and can be changed at runtime.** This is highly recommended against, as it usually leads to unreliability and lots of spaghetti.
