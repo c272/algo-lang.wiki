@@ -2,6 +2,7 @@ In Algo, it's possible to round numbers to a given number of significant figures
 
 ```
 import "std/io";
+import "std/core";
 
 //get some float
 print "Enter a float!";
@@ -15,6 +16,7 @@ But what if you want to use this variable for calculations later on, but still w
 
 ```
 import "std/io";
+import "std/core";
 
 //get some float
 print "Enter a float!";
@@ -31,6 +33,7 @@ This system also works if you use variables/expressions for the amount of figure
 
 ```
 import "std/io";
+import "std/core";
 
 //get some float
 print "Enter a float!";
