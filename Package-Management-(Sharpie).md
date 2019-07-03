@@ -1,4 +1,6 @@
-Algo uses a package management system based off the "Sharpie" package manager ([see here](https://github.com/c272/sharpie)). This is a quick overview of how the system works, and how you can install and remove packages.
+Algo uses a package management system based off the "Sharpie" package manager ([see here](https://github.com/c272/sharpie)). 
+
+Below is a quick overview of how the system works, and how you can install and remove packages. This is a modified version of the Sharpie `README`, for the Algo version of the project.
 
 ## Sources
 Before adding packages, you must first add sources which you can draw packages from. Think of these as massive collections of packages which Sharpie pulls from when looking to install a package. If it finds a matching package in a source, it will attempt to download it. However, without any sources added, there are no packages to draw from.
