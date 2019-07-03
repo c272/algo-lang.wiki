@@ -40,6 +40,28 @@ for (i in [0, 1, 2, 3]) {
 ```
 The given index name in a for loop begins at zero, and ends at the index corresponding to the last element of the array. For literal ranges, the index loops inclusive of the given end number.
 
+You can also create a "foreach" loop, which instead of providing the index for each loop of the block, provides the actual value. Here's an example of using that, versus the char list one above.
+
+**Normal `for` Loop**
+```
+//Enumerating an existing list.
+let array = [0, 1, 2, 3, 4];
+for (i in array) {
+    print array[i];
+}
+```
+
+**`foreach` Loop**
+```
+//Enumerating an existing list.
+let array = [0, 1, 2, 3, 4];
+foreach (i in array) {
+    print i;
+}
+```
+
+These have the same output, but the foreach loop requires less work to get the value in the array, since the variable `i` is already set to that value at the start of each loop.
+
 ### "While" Loops
 While loops are used to complete an action until a condition is broken. For example, looping a specific number of times, or until the user clicks "Quit". A while block contains a check within brackets. When broken, the code inside the while block will not run again. If that condition is still true, the while block will run until it is not.
 
