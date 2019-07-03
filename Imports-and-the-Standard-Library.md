@@ -7,6 +7,12 @@ import "b";
 
 The entirety of script `b` will run when that line is called. You can use script `b` to define libraries to use, objects, or execute some commands, and they're all executed in the **same scope as `a.ag`**.
 
+You can also import scripts into a separate scope (execute them in a different scope) by using the `as` keyword.
+```
+import "b" as c;
+```
+This creates a library `c`, with the scope of `b.ag` contained within it.
+
 ## Standard Library
 `import` statements are also useful for using the standard library. Any files in the `algo/std` directory are considered standard library files, and can be imported from anywhere on your computer, regardless of relative directories.
 
