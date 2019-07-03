@@ -6,6 +6,8 @@ let b = 3;
 
 To delete a variable, you use the "disregard" keyword. You can disregard a single variable, or all variables at once by using a wildcard (`*`).
 
+*Note: using '\*' only deletes variables that are in the current scope. Variables in other scopes may not be affected.*
+
 ```
 disregard b;
 disregard *;
