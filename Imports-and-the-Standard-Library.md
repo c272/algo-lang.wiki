@@ -8,4 +8,9 @@ import "b";
 The entirety of script `b` will run when that line is called. You can use script `b` to define libraries to use, objects, or execute some commands, and they're all executed in the **same scope as `a.ag`**.
 
 ## Standard Library
-`import` statements are also useful for using the standard library. Any files in 
+`import` statements are also useful for using the standard library. Any files in the `algo/std` directory are considered standard library files, and can be imported from anywhere on your computer, regardless of relative directories.
+
+**Warning: If you write a script that has the same name as a standard library file, it will override references to the standard library. So, don't write any scripts with the names of the ones referenced below.**
+
+The current existing standard libraries are as follows, along with a brief description of their contents. To read more about specific standard libraries, they each have individual wiki pages that will be linked here.
+
