@@ -15,7 +15,7 @@ The entirety of script `b` will run when that line is called. You can use script
 The current existing standard libraries are as follows, along with a brief description of their contents. To read more about specific standard libraries, they each have individual wiki pages that will be linked here.
 
 | Name  | Import Statement | Description |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------------------ | ------------- |
 | core  | `import "core"`  | Contains explicit casting functions, array manipulation and more. |
 | io  | `import "io"`  | Contains input and output functions, like the ability to get input from console. |
 | string | `import "string"` | Contains string manipulation and checking functions. |
