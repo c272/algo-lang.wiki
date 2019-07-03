@@ -14,7 +14,7 @@ An integer can be cast to any value (eg. rational, float, string, boolean), but 
 To cast explicitly from a sensible source, such as `string` to `integer`, you can use the following functions, which are included in the `core` standard library.
 
 ```
-import "std/core";
+import "core";
 
 let x = ...
 str(x) //converts to string
