@@ -90,3 +90,16 @@ for (i up to 3) {
     break;
 }
 ```
+
+## Continuing
+Instead of completely stopping a loop, you can also skip forward to the next iteration of the loop. So, any statements afterwards in the loop body will not be run, and the loop statements will be run from the start. To put it into context, here is an example:
+```
+for (i up to 10) 
+{
+    if (i < 5) {
+        continue;
+    }
+
+    print i + " is bigger than or equal to 5!" //doesn't run the first 5 times (0-4)
+}
+```
