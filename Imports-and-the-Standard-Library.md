@@ -24,4 +24,4 @@ The current existing standard libraries are as follows, along with a brief descr
 | ------------- | ------------------------ | ------------- |
 | core  | `import "core"`  | Contains explicit casting functions, array manipulation and more. |
 | io  | `import "io"`  | Contains input and output functions, like the ability to get input from console. |
-| string | `import "string"` | Contains string manipulation and checking functions. |
+| string | `import "string"` | Contains string manipulation and checking functions. **Automatically imported with Core, but can be imported separately.** |
