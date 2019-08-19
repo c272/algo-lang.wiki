@@ -25,7 +25,26 @@ namespace YourNamespaceHere
 Next, implement the required methods and properties outlined in `IFunctionPlugin` (Visual Studio should have an option for this with the `CTRL + .` shortcut, but if not, there is an example below).
 
 ```
+public class AwesomeAlgoPlugin : IFunctionPlugin
+{
+    public string Name { get; set; } = "awesomeAlgoPlugin";
+    public List<AlgoPluginFunction> Functions { get; set; } = new List<AlgoPluginFunction>()
+    {
 
+    }
+}
 ```
 
+Now you can get round to implementing your custom functionality! To create a runnable function in Algo, your functions must all adhere to the `AlgoFunctionDelegate` delegate, which is outlined below in case you can't see in VS.
 
+```
+public static AlgoValue SomeCustomFunctionality(ParserRuleContext context, params AlgoValue[] args)
+{
+    ...
+}
+```
+
+**Here are some key tips for writing clean Algo functions:**
+* If you want to return nothing from a function, use `return null`. `AlgoValue.Null` is an actual null Algo value, whereas `null` is returning nothing.
+* You can check the types of your arguments by using `args[i].Type == AlgoValueType.x`.
+* Use `Error.Fatal` to throw errors instead of `Error.FatalNoContext`, it helps the user trace the error. You can pass in the `ParserRuleContext` provided in the arguments of the function.
