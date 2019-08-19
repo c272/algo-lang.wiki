@@ -22,6 +22,10 @@ The current existing standard libraries are as follows, along with a brief descr
 
 | Name  | Import Statement | Description |
 | ------------- | ------------------------ | ------------- |
-| core  | `import "core"`  | Contains explicit casting functions, array manipulation and more. |
+| core  | `import "core"`  | Contains explicit casting functions, array manipulation and more. **Automatically imported.** |
+| string | `import "string"` | Contains string manipulation functions. **Automatically imported inside `core`.**
 | io  | `import "io"`  | Contains input and output functions, like the ability to get input from console. |
-| string | `import "string"` | Contains string manipulation and checking functions. **Automatically imported with Core, but can be imported separately.** |
+| json | `import "json"` | Contains serializing and deserializing functions for the JSON format. |
+| maths | `import "maths"` | Contains various mathematical functions. |
+| reflection | `import "reflection"` | Allows you to manage (create, delete, edit) variables using their string names. |
+| web | `import "web"` | All web functions, including server, GET, POST and other HTTP functions. |
