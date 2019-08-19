@@ -29,7 +29,7 @@ This is the Algo wiki, which contains all learning and documentation resources f
 [todo]
 
 **ALGI and ALEC**
-[todo]
+[Algo Language & Grammar Interpreter / Algo Language Executable Compiler]
 
 **Contribution Guidelines**
 [todo]
