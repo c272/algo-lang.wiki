@@ -5,7 +5,18 @@ This is the Algo wiki, which contains all learning and documentation resources f
 
 ### Using Algo
 **Getting Started**
-[todo]
+* [Printing to Console](https://github.com/c272/algo-lang/wiki/Printing-to-Console)
+* [Variables](https://github.com/c272/algo-lang/wiki/Variables)
+* [If, Else and Loops](https://github.com/c272/algo-lang/wiki/If,-Else-and-Loops)
+* [Checks and Conditionals](https://github.com/c272/algo-lang/wiki/Checks-and-Conditionals)
+* [Functions](https://github.com/c272/algo-lang/wiki/Functions)
+* [Lists](https://github.com/c272/algo-lang/wiki/Lists)
+* [Objects](https://github.com/c272/algo-lang/wiki/Objects)
+* [Expressions](https://github.com/c272/algo-lang/wiki/Expressions)
+* [Enums](https://github.com/c272/algo-lang/wiki/Enums)
+* [Rounding](https://github.com/c272/algo-lang/wiki/Rounding)
+* [Libraries](https://github.com/c272/algo-lang/wiki/Libraries)
+* [Imports and the Standard Library](https://github.com/c272/algo-lang/wiki/Imports-and-the-Standard-Library)
 
 **Standard Libraries**
 [todo]
