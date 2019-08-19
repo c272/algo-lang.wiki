@@ -15,7 +15,7 @@ else {
 }
 ```
 
-Inside the brackets of the if/else if blocks are checks, which (if passed) will cause the statements inside the block to execute. For more information on that, see the [checks and conditionals article]().
+Inside the brackets of the if/else if blocks are checks, which (if passed) will cause the statements inside the block to execute. For more information on that, see the [checks and conditionals article](https://github.com/c272/algo-lang/wiki/Checks-and-Conditionals).
 
 ### "For" Loops
 For loops are typically used to enumerate over arrays, or repeat a statement a number of times. If you have an existing array, you can use a for loop to enumerate over it. For loops will also take literal arrays. Here is an example of all of those types.
