@@ -74,7 +74,7 @@ while (x != null & x <= 5) {
 
 print x; //x == 6
 ```
-For more information on checks, refer to this article on [checks and conditionals]().
+For more information on checks, refer to this article on [checks and conditionals](https://github.com/c272/algo-lang/wiki/Checks-and-Conditionals).
 
 ### Breaking
 To stop a loop while it's running, you use a return statement to return a value, or a break statement to simply stop the loop. Here is an example of both below:
