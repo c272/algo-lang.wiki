@@ -4,7 +4,7 @@ Expressions in Algo are any calculations which return a value to be used. For ex
 let x = 3 + 2; //"3 + 2" is the expression
 ```
 
-There are several different operators that can be used in expressions, some of which have different precedence levels than others (eg. powers are evaluated before addition), which are listed below.
+There are several different operators that can be used in expressions, some of which have different precedence levels than others (eg. powers are evaluated before addition), which are listed below. Higher precedence level means they are evaluated first.
 
 | Symbol (Example)  | "English" Meaning | Precedence Level |
 | ------------- | ------------- | ------------ |
