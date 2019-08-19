@@ -17,7 +17,7 @@ This is the Algo wiki, which contains all learning and documentation resources f
 **Adding to the Standard Library**
 [todo]
 
-*ALGI and ALEC**
+**ALGI and ALEC**
 [todo]
 
 **Contribution Guidelines**
