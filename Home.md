@@ -11,11 +11,12 @@ This is the Algo wiki, which contains all learning and documentation resources f
 * [Checks and Conditionals](https://github.com/c272/algo-lang/wiki/Checks-and-Conditionals)
 * [Functions](https://github.com/c272/algo-lang/wiki/Functions)
 * [Lists](https://github.com/c272/algo-lang/wiki/Lists)
-* [Objects](https://github.com/c272/algo-lang/wiki/Objects)
+* [Objects](https://github.com/c272/algo-lang/wiki/Objects) [todo]
 * [Expressions](https://github.com/c272/algo-lang/wiki/Expressions)
 * [Enums](https://github.com/c272/algo-lang/wiki/Enums)
 * [Rounding](https://github.com/c272/algo-lang/wiki/Rounding)
 * [Libraries](https://github.com/c272/algo-lang/wiki/Libraries)
+* [Try/Catch](https://github.com/c272/algo-lang/wiki/Catching-Exceptions) [todo]
 * [Imports and the Standard Library](https://github.com/c272/algo-lang/wiki/Imports-and-the-Standard-Library)
 
 **Standard Libraries**
