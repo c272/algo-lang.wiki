@@ -4,6 +4,12 @@
 This is the Algo wiki, which contains all learning and documentation resources for the language. Docs will not always be up to date for breaking changes, so it's recommended to use the release builds when using the docs as a reference. Here's a table of contents for the general categories on the Wiki:
 
 ### Using Algo
+**Language Support Extensions**
+* [Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=c272.Algo)
+* Atom (*Coming in v0.0.4*)
+* Sublime Text 3 (*Coming in v0.0.4*)
+
+### Programming in Algo
 **Getting Started**
 * [Printing to Console](https://github.com/c272/algo-lang/wiki/Printing-to-Console)
 * [Variables](https://github.com/c272/algo-lang/wiki/Variables)
