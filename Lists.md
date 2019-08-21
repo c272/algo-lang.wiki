@@ -22,5 +22,6 @@ remove "hello" from myList;
 
 //Remove and add with index.
 add "hello" to myList at 0; //insert at index 0
-remove 0 from myList; //remove at index 0
+remove 0 in myList; //remove at index 0
+remove "hello" from myList; //remove the item "hello"
 ```
