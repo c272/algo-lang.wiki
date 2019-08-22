@@ -9,6 +9,10 @@ This is the Algo wiki, which contains all learning and documentation resources f
 * Atom (*Coming in v0.0.4*)
 * Sublime Text 3 (*Coming in v0.0.4*)
 
+**Command Line**
+* [Using the Algo Interpreter (ALGI)](https://github.com/c272/algo-lang/wiki/Using-the-Algo-Interpreter) [todo]
+* [Using the Algo Compiler (ALEC)]() [todo]
+
 ### Programming in Algo
 **Getting Started**
 * [Printing to Console](https://github.com/c272/algo-lang/wiki/Printing-to-Console)
