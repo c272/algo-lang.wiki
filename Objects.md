@@ -2,7 +2,7 @@ Objects in Algo are similar to objects in JavaScript, but with a twist. To creat
 ```
 let x = object
 {
-
+    //insert your properties here :)
 };
 ```
 *Note that defining an object also requires a trailing semicolon, unlike libraries and other braced structs.*
