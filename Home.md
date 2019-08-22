@@ -10,7 +10,7 @@ This is the Algo wiki, which contains all learning and documentation resources f
 * Sublime Text 3 (*Coming in v0.0.4*)
 
 **Command Line**
-* [Using the Algo Interpreter (ALGI)](https://github.com/c272/algo-lang/wiki/Using-the-Algo-Interpreter) [todo]
+* [Using the Algo Interpreter (ALI)](https://github.com/c272/algo-lang/wiki/Using-the-Algo-Interpreter) [todo]
 * [Using the Algo Compiler (ALEC)]() [todo]
 
 ### Programming in Algo
@@ -39,8 +39,8 @@ This is the Algo wiki, which contains all learning and documentation resources f
 **Adding to the Standard Library**
 [todo]
 
-**ALGI and ALEC**
-[Algo Language & Grammar Interpreter / Algo Language Executable Compiler]
+**ALI and ALEC**
+[Algo Language Interpreter / Algo Language Executable Compiler]
 
 **Contribution Guidelines**
 [todo]
