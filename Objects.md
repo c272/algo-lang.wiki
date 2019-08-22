@@ -25,6 +25,24 @@ print x.y; //3
 print x.z; //empty list
 ```
 
+You can also define functions within objects, within which you can access the scope of the object, like so.
+
+*Note: This object won't be able to be serialized with the `json` library until all functions are stripped out.*
+```
+let x = object
+{
+    let counter = 0;
+    let increment() = 
+    {
+        counter++;
+    }
+}
+
+print x.counter; //0
+x.increment();
+print x.counter; //1
+```
+
 Objects are **always mutable**, and can have properties added and removed from them using `let` and `disregard` at any time. You can also serialize and deserialize objects from JSON using the `json` standard library! Here's a quick example of that:
 ```
 import "json";
