@@ -21,7 +21,7 @@ This is the Algo wiki, which contains all learning and documentation resources f
 * [Checks and Conditionals](https://github.com/c272/algo-lang/wiki/Checks-and-Conditionals)
 * [Functions](https://github.com/c272/algo-lang/wiki/Functions)
 * [Lists](https://github.com/c272/algo-lang/wiki/Lists)
-* [Objects](https://github.com/c272/algo-lang/wiki/Objects) [todo]
+* [Objects](https://github.com/c272/algo-lang/wiki/Objects)
 * [Expressions](https://github.com/c272/algo-lang/wiki/Expressions)
 * [Enums](https://github.com/c272/algo-lang/wiki/Enums)
 * [Rounding](https://github.com/c272/algo-lang/wiki/Rounding)
