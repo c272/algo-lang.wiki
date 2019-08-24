@@ -7,7 +7,7 @@ Terminates the running Algo program, given an exit code. '0' is considered a suc
 
 **Parameters:**
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | exitCode | The exit code to assign to the program upon termination. |
 
 **Usage:**
@@ -21,7 +21,7 @@ Returns the length of the string or list passed in.
 
 **Parameters:**
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | x | The item to return the length of. |
 
 **Usage:**
