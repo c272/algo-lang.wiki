@@ -17,10 +17,13 @@ Terminates the running Algo program, given an exit code. '0' is considered a suc
 terminate(0);
 ```
 
+***
+
 ### `len(x)`
 Returns the length of the string or list passed in.
 
 **Parameters:**
+
 | Name | Description |
 | ---- | ----------- |
 | x | The item to return the length of. |
@@ -33,6 +36,8 @@ print len(x); //3
 let y = "string";
 print len(y); //6
 ```
+
+***
 
 ### The `string` library
 The entire string library is automatically imported in `core`. To see documentation for string manipulation, click [here.](https://github.com/c272/algo-lang/wiki/The-String-Standard-Library)
