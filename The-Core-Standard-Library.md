@@ -190,4 +190,18 @@ let twoIndex = array.indexOf(2, x); //0
 
 ***
 
-###
+### `array.contains(item, arr)`
+Returns whether the given array contains an item.
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| item | The item to search for in the array. |
+| arr | The array to search. |
+
+**Usage:**
+```
+let x = [2, 3, 4];
+let xHasTwo = array.contains(2, x);
+```
