@@ -1,6 +1,6 @@
-**Description**
-
 The contents of this library are automatically imported into Algo on runtime. You can call all of these *without using any import statements*. Don't try and import this library, as it will throw an error.
+
+***
 
 ### `terminate(exitCode)`
 Terminates the running Algo program, given an exit code. '0' is considered a successful execution of the program, '-1' is considered a failure. This follows C# exit code guidelines.
