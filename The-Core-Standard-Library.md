@@ -6,6 +6,7 @@ The contents of this library are automatically imported into Algo on runtime. Yo
 Terminates the running Algo program, given an exit code. '0' is considered a successful execution of the program, '-1' is considered a failure. This follows C# exit code guidelines.
 
 **Parameters:**
+
 | Name | Description |
 | ---- | ----------- |
 | exitCode | The exit code to assign to the program upon termination. |
