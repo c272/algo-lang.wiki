@@ -30,7 +30,14 @@ This is the Algo wiki, which contains all learning and documentation resources f
 * [Imports and the Standard Library](https://github.com/c272/algo-lang/wiki/Imports-and-the-Standard-Library)
 
 **Standard Libraries**
-[todo]
+* [Library Index](https://github.com/c272/algo-lang/wiki/Standard-Library-Documentation)
+* [`core`]()
+* [`io`]()
+* [`json`]()
+* [`maths`]()
+* [`reflection`]()
+* [`string`]()
+* [`web`]()
 
 ### Contributing to Algo
 **Algo's Grammar**
