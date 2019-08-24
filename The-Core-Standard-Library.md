@@ -127,7 +127,9 @@ let x = "false";
 let y = bool(x); //false
 ```
 
-*** `typeof(x)`
+*** 
+
+### `typeof(x)`
 Gets the type of a variable, and returns it. The type returned is a `core.types` enum.
 
 **Parameters:**
