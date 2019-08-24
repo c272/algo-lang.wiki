@@ -127,3 +127,65 @@ let x = "false";
 let y = bool(x); //false
 ```
 
+*** `typeof(x)`
+Gets the type of a variable, and returns it. The type returned is a `core.types` enum.
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| x | The variable to get the type of. |
+
+**Usage:**
+```
+let x = 3; //integer
+let typeOfX = typeof(x);
+
+if (typeOfX == core.types.Integer)
+{
+    print "this is an integer!"; //this will run.
+}
+```
+
+***
+
+### `core.types`
+An enum, listing all the possible types in Algo. Returned from `typeof(x)`.
+
+**Possible Values:**
+```
+String,
+Integer,
+Float,
+Rational,
+Boolean,
+List,
+Function,
+EmulatedFunction,
+Object,
+Break,
+Continue,
+Null
+```
+
+***
+
+### `array.indexOf(item, arr)`
+Returns the index of a given item in an array. If the item is not present, -1 is returned.
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| item | The item to search for in the array. |
+| arr | The array to search. |
+
+**Usage:**
+```
+let x = [2, 3, 4];
+let twoIndex = array.indexOf(2, x); //0
+```
+
+***
+
+###
