@@ -65,3 +65,63 @@ Sets the output colour for future `print` statements. The colour is an enum valu
 ```
 output.setConsoleColour(consoleColour.Black); //set the console text colour to black
 ```
+
+***
+
+### `consoleColour`
+An enum that represents all colours available to set the console text to. Used in `output.setConsoleColour`.
+
+**Values:**
+```
+Black,
+DarkBlue,
+DarkGreen,
+DarkCyan,
+DarkRed,
+DarkMagenta,
+DarkYellow,
+Gray,
+DarkGray,
+Blue,
+Green,
+Cyan,
+Red,
+Magenta,
+Yellow,
+White
+```
+
+***
+
+### `output.createFile(path)`
+Creates a file on disk, and writes a blank string to it. Uses relative or absolute path, based on the .NET Pathing Engine. The directories that the file is being created in must all exist, otherwise an error will be thrown.
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| path | The path to create a file at. |
+
+**Usage:**
+```
+output.createFile("example.txt"); //creates "example.txt" in the executing directory.
+```
+
+***
+
+### `file.exists(path)`
+Checks whether a file exists at the given path. Returns a boolean value.
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| path | The file to check the existence of. |
+
+**Usage:**
+```
+if (file.exists("example.txt"))
+{
+    print "./example.txt exists!";
+}
+```
