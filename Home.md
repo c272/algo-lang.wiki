@@ -6,8 +6,7 @@ This is the Algo wiki, which contains all learning and documentation resources f
 ### Using Algo
 **Language Support Extensions**
 * [Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=c272.Algo)
-* Atom (*Coming in v0.0.4*)
-* Sublime Text 3 (*Coming in v0.0.4*)
+* [Sublime Text 3](https://github.com/c272/algo-lang/tree/master/Syntax%20Highlighting/Sublime%20Text%20Package)
 
 **Command Line**
 * [Using the Algo Interpreter (ALI)](https://github.com/c272/algo-lang/wiki/Using-the-Algo-Interpreter) [todo]
