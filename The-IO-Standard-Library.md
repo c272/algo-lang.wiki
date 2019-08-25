@@ -6,6 +6,7 @@ This library spans common input and output functions including file reading and 
 Gets input from the default input method, usually the keyboard (unless one isn't connected).
 
 **Parameters:**
+
 None.
 
 **Usage:**
