@@ -30,6 +30,5 @@ let obj = object
     let z = [1, 2];
 }
 
-let someJSON = json.make(obj); //{ x: 3, y:"example", z:[1, 2]}
-```
+let someJSON = json.make(obj); //{ x:3, y:"example", z:[1, 2]}
 ```
