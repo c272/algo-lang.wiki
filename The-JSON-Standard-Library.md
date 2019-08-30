@@ -32,3 +32,21 @@ let obj = object
 
 let someJSON = json.make(obj); //{ x:3, y:"example", z:[1, 2]}
 ```
+
+***
+
+### `json.parse(str)`
+
+Parses a JSON string to an Algo object. 
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| str | The JSON string to parse to Algo object. |
+
+**Usage:**
+```
+let x = json.parse("{ x: 3 }");
+//x has one property, x, that has value 3.
+```
