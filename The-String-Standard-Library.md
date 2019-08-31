@@ -38,3 +38,11 @@ if (string.contains("foo", "oo"))
     print "hello"; //this is printed
 }
 ```
+
+***
+
+### `string.split(str, delim)`
+
+Splits a given string using the provided delimiter, returning a list. The list is always at least one value long.
+
+todo
