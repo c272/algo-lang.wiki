@@ -45,4 +45,53 @@ if (string.contains("foo", "oo"))
 
 Splits a given string using the provided delimiter, returning a list. The list is always at least one value long.
 
-todo
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| str | The string to split into a list. |
+| delim | The delimiter to split by. |
+
+**Usage:**
+```
+let x = "This! is! a! string";
+print string.split(x, "! "); //["This", "is", "a", "string"]
+```
+
+***
+
+### `string.replace(base, old, new)`
+
+Replace any occurences of a substring with another string (eg. replace "a" with "b" in "aaa" will result in "bbb").
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| base | The base string to replace in. |
+| old | The substring to replace.
+| new | The new string to replace the old one with. |
+
+**Usage:**
+```
+let x = "hello world!";
+x = string.replace(x, "hello", "eyo");
+print x; //eyo world!
+```
+
+***
+
+### `string.reverse(x)`
+
+Reverses the given string, and returns it.
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| x | The string to reverse. |
+
+**Usage:**
+```
+print string.reverse("wahoo"); //oohaw
+```
