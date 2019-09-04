@@ -114,3 +114,45 @@ Returns a substring of the original string, given a start and a length.
 ```
 print string.substring("hello world", 2, 3); //llo 
 ```
+
+***
+
+### `string.endsWith(base, sub)`
+
+Returns a boolean, representing whether a given string ends with a substring (eg. returns `true` for "does 'chocolate' end in 'ate').
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| base | The base string to check the end of. |
+| sub | The substring to look for at the end. |
+
+**Usage:**
+```
+if (string.endsWith("qualification", "cation")) //true
+{
+    print "\qQualification\q ends with \qcation\q";
+}
+```
+
+***
+
+### `string.startsWith(base, sub)`
+
+Returns a boolean, representing whether a given string starts with a substring (eg. returns `true` for "does 'chocolate' start with 'cho').
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| base | The base string to check the start of. |
+| sub | The substring to look for at the start. |
+
+**Usage:**
+```
+if (string.startsWith("qualification", "qualif")) //true
+{
+    print "\qQualification\q starts with \qqualif\q";
+}
+```
