@@ -95,3 +95,22 @@ Reverses the given string, and returns it.
 ```
 print string.reverse("wahoo"); //oohaw
 ```
+
+***
+
+### `string.substring(base, start, length)`
+
+Returns a substring of the original string, given a start and a length.
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| base | The base string to get a substring from. |
+| start | The starting index (included). |
+| length | The length of the substring. |
+
+**Usage:**
+```
+print string.substring("hello world", 2, 3); //llo 
+```
