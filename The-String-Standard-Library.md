@@ -156,3 +156,71 @@ if (string.startsWith("qualification", "qualif")) //true
     print "\qQualification\q starts with \qqualif\q";
 }
 ```
+
+***
+
+### `string.isInteger(x)`
+
+Checks whether a given string would properly evaluate to an Algo integer, returns a boolean.
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| x | The string to check. |
+
+**Usage:**
+```
+let x = "3";
+print string.isInteger(x); //true
+```
+
+***
+
+### `string.isFloat(x)`
+
+Checks whether a given string would properly evaluate to an Algo floating point number, returns a boolean.
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| x | The string to check. |
+
+**Usage:**
+```
+let x = "3.14159265";
+print string.isFloat(x); //true
+```
+
+### `string.toUpper(x)`
+
+Returns the given string, but converted to be all upper case.
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| x | The string to make upper case. |
+
+**Usage:**
+```
+print string.toUpper("Hello world."); //HELLO WORLD.
+```
+
+***
+
+### `string.toLower(x)`
+
+Returns the given string, but converted to be all lower case.
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| x | The string to make lower case. |
+
+**Usage:**
+```
+print string.toLower("HeLlo WorLd."); //hello world.
+```
