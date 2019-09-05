@@ -8,4 +8,4 @@ Algo has several console arguments you can use to start in different modes, turn
 | `algo [filename] --dev` | Executes an Algo script, while showing lexed tokens and the action tree. Dumps variables upon finish. |
 | `algo [filename]` | Executes an Algo script. |
 | `algo help` | Displays help information for Algo's commands. |
-| `algo pkg [...]` | Executes package manager commands.
+| `algo pkg [...]` | Executes package manager commands. |
