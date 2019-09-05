@@ -14,10 +14,10 @@ catch(e)
 
 It is generally bad practice to include lots of try/catch statements in your code, but (as per the Python guidelines), it is better to ask forgiveness for an error rather than ask permission in Algo. For example, if you wanted to safely open a file that the user provided, you could:
 
- 1. Check that the file exists.
- 2. Check it's readable as text.
- 3. Check the file isn't locked.
- 4. ...
+1. Check that the file exists.
+2. Check it's readable as text.
+3. Check the file isn't locked.
+4. ...
 
 Or, you could do this:
 
