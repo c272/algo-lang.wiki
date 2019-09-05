@@ -25,7 +25,7 @@ This is the Algo wiki, which contains all learning and documentation resources f
 * [Enums](https://github.com/c272/algo-lang/wiki/Enums)
 * [Rounding](https://github.com/c272/algo-lang/wiki/Rounding)
 * [Libraries](https://github.com/c272/algo-lang/wiki/Libraries)
-* [Try/Catch](https://github.com/c272/algo-lang/wiki/Catching-Exceptions) [todo]
+* [Catching and Throwing Errors](https://github.com/c272/algo-lang/wiki/Catching-and-Throwing-Errors)
 * [Imports and the Standard Library](https://github.com/c272/algo-lang/wiki/Imports-and-the-Standard-Library)
 
 **Standard Libraries**
