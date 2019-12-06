@@ -112,6 +112,23 @@ let y = flt(x); //40.2323
 
 ***
 
+### `hex(x)`
+Cast the given variable to hexadecimal, and returns it. If the cast fails, then an error is thrown.
+
+**Parameters:**
+
+| Name | Description |
+| ---- | ----------- |
+| x | The variable to cast to hex. |
+
+**Usage:**
+```
+let x = "40.2323";
+let y = hex(x); //0x....
+```
+
+***
+
 ### `bool(x)`
 Cast the given variable to a bool, and return it. If the cast fails, then an error is thrown.
 
