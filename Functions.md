@@ -1,5 +1,5 @@
 ## Basics
-Algo is a function-oriented language, so functions are extremely flexible, and can be passed around like any other variable, and called as delegate that way. To define a function, you can do the following:
+Algo is at heart a functional language, so functions are extremely flexible, and can be passed around like any other variable, and called as delegate that way. To define a function, you can do the following:
 ```
 let f(x) = {
     print "You passed in '" + x + "'!";
