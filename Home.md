@@ -10,7 +10,7 @@ This is the Algo wiki, which contains all learning and documentation resources f
 
 **Command Line**
 * [Using the Algo Interpreter (ALI)](https://github.com/c272/algo-lang/wiki/Using-the-Algo-Interpreter)
-* [Using the Algo Compiler (ALEC)](https://github.com/c272/algo-lang/wiki/Using-ALEC) [todo]
+* [Using the Algo Compiler (ALEC)](https://github.com/c272/algo-lang/wiki/Using-the-ALEC) [todo]
 
 ### Programming in Algo
 **Getting Started**
