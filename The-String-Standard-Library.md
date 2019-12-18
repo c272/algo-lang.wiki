@@ -1,4 +1,4 @@
-Contains all string manipulation and regex functions for Algo.
+Contains all string manipulation and regex functions for Algo. The contents of this library are automatically imported into Algo on runtime. You can call all of these *without using any import statements*. Don't try and import this library, as it will throw an error.
 
 ***
 
