@@ -3,3 +3,4 @@ Things to talk about:
 * Object Scope
 * Library Scope
 * Function Scope
+* Scope Heirarchy
