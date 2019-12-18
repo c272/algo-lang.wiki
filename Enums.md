@@ -43,10 +43,10 @@ getFruit(fruits.apple);
 **They remove ambiguity**, which is quite useful.
 
 ### Enums as Objects
-In Algo, enums are simply objects which have variables with the given names (eg. value1 and value2), and a value of integers ascending from zero. So, if you define an enum as above, it's the same as doing:
+In Algo, enums are internally represented as objects which have variables with the given names (eg. value1 and value2), and a value of integers ascending from zero. So, if you define an enum as above, it's the same as doing:
 ```
 let myEnum = object {
-    let value1 = 0;
+    let value1 = 0; //DON'T MUTATE THESE!
     let value2 = 1;
 };
 ```
