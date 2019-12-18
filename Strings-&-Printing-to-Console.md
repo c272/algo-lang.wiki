@@ -13,3 +13,5 @@ If you want to include endlines, quotes, carriage returns or tabs in your string
 \r - Carriage Return
 \t - Tab
 ```
+
+The `print` command can be used with all base data types, and is not restricted to just strings. It will also attempt to stringify any user defined data structures, however it is not guaranteed to succeed.
