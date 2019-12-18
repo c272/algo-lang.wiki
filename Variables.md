@@ -22,6 +22,7 @@ Variables can be of the following types:
 | Float | 1.23 |
 | Rational | 1/23 |
 | Boolean | true |
+| Bytes | 0x2B |
 | List | [3, 4, 5, 6] |
 | Function | ... |
 | EmulatedFunction | ... |
