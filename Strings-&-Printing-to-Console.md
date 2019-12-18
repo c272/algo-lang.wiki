@@ -3,8 +3,13 @@ To print to console, you can use the `print` command. This command is not a func
 A value can be printed using the command:
 `print [value];`
 
-So, to print `3`, you would enter:
-`print 3;`
+*Example:*
+```
+>> print "Hello World!";
+Hello World!
+>> print 12345 + 10;
+12355
+```
 
 If you want to include endlines, quotes, carriage returns or tabs in your string, you can use the following escape codes:
 ```
