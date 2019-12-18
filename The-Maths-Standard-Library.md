@@ -4,7 +4,7 @@ Contains most core mathematical functions and libraries for Algo.
 
 ### `maths.random.int()`
 
-Generates a random integer between the max negative INT32 and the max positive INT32 value.
+Generates a random integer between the max negative `INT32` and the max positive `INT32` value.
 
 **Parameters:**
 
