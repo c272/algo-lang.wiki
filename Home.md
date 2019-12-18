@@ -33,7 +33,7 @@ This is the Algo wiki, which contains all learning and documentation resources f
 * [Scopes in Algo](https://github.com/c272/algo-lang/wiki/Scopes-in-Algo) [todo]
 * [Byte Manipulation]() [todo]
 * [JSON Serialization]() [todo]
-* ["Extern" and Plugin Functions]() [todo]
+* [Externals and Function Plugins]() [todo]
 
 **Standard Libraries**
 * [Library Index](https://github.com/c272/algo-lang/wiki/Standard-Library-Documentation)
