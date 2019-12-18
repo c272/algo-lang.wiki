@@ -21,4 +21,4 @@ This time, there will be no header printed like above, and it will simply automa
 | `algo [filename] --dev` | Executes an Algo script, while showing lexed tokens and the action tree. Dumps variables upon finish. |
 | `algo [filename]` | Executes an Algo script. |
 
-Once you've tested and run your script, you may want to compile it for portability, or to hand to others. To do this, you can use the [Algo Language Executable Compiler (ALEC)](https://github.com/c272/algo-lang/wiki/Using-ALEC).
+Once you've tested and run your script, you may want to compile it for portability, or to hand to others. To do this, you can use the [Algo Language Executable Compiler (ALEC)](https://github.com/c272/algo-lang/wiki/Using-the-ALEC).
