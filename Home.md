@@ -25,10 +25,13 @@ This is the Algo wiki, which contains all learning and documentation resources f
 * [Expressions](https://github.com/c272/algo-lang/wiki/Expressions)
 * [Enums](https://github.com/c272/algo-lang/wiki/Enums)
 * [Rounding](https://github.com/c272/algo-lang/wiki/Rounding)
-* [Byte Manipulation]() [todo]
 * [Libraries](https://github.com/c272/algo-lang/wiki/Libraries)
 * [Catching and Throwing Errors](https://github.com/c272/algo-lang/wiki/Catching-and-Throwing-Errors)
 * [Imports and the Standard Library](https://github.com/c272/algo-lang/wiki/Imports-and-the-Standard-Library)
+
+**Learn Some More**
+* [Byte Manipulation]() [todo]
+* [JSON Serialization]() [todo]
 
 **Standard Libraries**
 * [Library Index](https://github.com/c272/algo-lang/wiki/Standard-Library-Documentation)
