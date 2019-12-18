@@ -20,7 +20,7 @@ print x; //random.
 
 ### `maths.random.intRange(min, max)`
 
-Generates a random integer between the given values (the values must be between the max negative INT32 and the max positive INT32).
+Generates a random integer between the given values (the values must be between the max negative `INT32` and the max positive `INT32`).
 
 **Parameters:**
 
