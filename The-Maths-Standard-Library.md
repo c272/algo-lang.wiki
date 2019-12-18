@@ -1,4 +1,4 @@
-Contains most cor emathematical functions and libraries for Algo.
+Contains most core mathematical functions and libraries for Algo.
 
 ***
 
