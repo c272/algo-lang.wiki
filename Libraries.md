@@ -1,4 +1,4 @@
-In Algo, libraries are similar to objects in how they are created and accessed. However, libraries are created in their own completely separate scope, and can't interact with the parent scopes directly. They are commonly used for imported files to define a separate scope for the file. Below is how you define a library in Algo:
+In Algo, libraries are similar to objects in how they are created and accessed. However, libraries are created in their own completely separate scope (see [Scopes in Algo](https://github.com/c272/algo-lang/wiki/Scopes-in-Algo)), and can't interact with the parent scopes directly. They are commonly used for imported files to define a separate scope for the file. Below is how you define a library in Algo:
 ```
 library myLib 
 {
