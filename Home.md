@@ -30,7 +30,7 @@ This is the Algo wiki, which contains all learning and documentation resources f
 * [Imports and the Standard Library](https://github.com/c272/algo-lang/wiki/Imports-and-the-Standard-Library)
 
 **Further Reading**
-* [Scopes in Algo]() [todo]
+* [Scopes in Algo](https://github.com/c272/algo-lang/wiki/Scopes-in-Algo) [todo]
 * [Byte Manipulation]() [todo]
 * [JSON Serialization]() [todo]
 
