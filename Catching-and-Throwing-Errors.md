@@ -39,3 +39,5 @@ while (true)
     }
 }
 ```
+
+The second one is arguably easier, and saves a lot of headaches and edge cases. So, use sparingly but well.
