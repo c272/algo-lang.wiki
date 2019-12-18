@@ -9,6 +9,7 @@ This is the Algo wiki, which contains all learning and documentation resources f
 * [Sublime Text 3](https://github.com/c272/algo-lang/tree/master/Syntax%20Highlighting/Sublime%20Text%20Package)
 
 **Command Line**
+* [Console Arguments](https://github.com/c272/algo-lang/wiki/Console-Arguments)
 * [Using the Algo Interpreter (ALI)](https://github.com/c272/algo-lang/wiki/Using-the-Algo-Interpreter)
 * [Using the Algo Compiler (ALEC)](https://github.com/c272/algo-lang/wiki/Using-the-ALEC)
 
