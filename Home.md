@@ -14,7 +14,7 @@ This is the Algo wiki, which contains all learning and documentation resources f
 
 ### Programming in Algo
 **Getting Started**
-* [Printing to Console](https://github.com/c272/algo-lang/wiki/Printing-to-Console)
+* [Strings & Printing to Console](https://github.com/c272/algo-lang/wiki/Strings-&-Printing-to-Console)
 * [Variables](https://github.com/c272/algo-lang/wiki/Variables)
 * [If, Else and Loops](https://github.com/c272/algo-lang/wiki/If,-Else-and-Loops)
 * [Checks and Conditionals](https://github.com/c272/algo-lang/wiki/Checks-and-Conditionals)
